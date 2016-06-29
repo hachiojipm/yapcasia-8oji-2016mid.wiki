@@ -4,6 +4,7 @@
 - [設営](https://github.com/hachiojipm/yapcasia-8oji-2016mid/wiki/%E8%A8%AD%E5%96%B6%E4%BD%9C%E6%A5%AD%E9%96%A2%E9%80%A3)
 - [撤収](https://github.com/hachiojipm/yapcasia-8oji-2016mid/wiki/%E6%92%A4%E5%8F%8E%E9%96%A2%E9%80%A3) 
 - [開場情報、非常時対応方法](https://github.com/hachiojipm/yapcasia-8oji-2016mid/wiki/%E4%BC%9A%E5%A0%B4%E6%83%85%E5%A0%B1%E3%80%81%E8%AB%B8%E6%B3%A8%E6%84%8F)
+- 緊急時用電話連絡帳 -> 当日紙で配付
 
 # A〜Cトーク部屋班
 
