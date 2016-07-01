@@ -22,7 +22,8 @@
 ## LTなんだけど10分の方が二名だけいらっしゃる
 
 - 以下二名だけLTなんですが10分です、例外的ですみませんが注意してください。
-- 7/2 C部屋 nabesinさん「夏のフィッシングまつり」 なお、動画公開不可
+- 7/2 C部屋 ~~nabesinさん「夏のフィッシングまつり」~~ なお、動画公開不可
+  - [コメント](https://github.com/hachiojipm/yapcasia-8oji-2016mid-timetable/issues/86#issuecomment-229868021) にて5分に変更とのこと
 - 7/3 C部屋 sugartakerさん「分析ツールのPowerBIで”無料で”社内の作業効率を10倍にした話」
 
 ## 手順
